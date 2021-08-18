@@ -99,7 +99,7 @@ output {
 sudo /usr/share/logstash/bin/logstash -f /etc/logstash/conf.d/mysql.conf
 ```
 
-## 인덱스 생성
+4. ## 인덱스 생성
 여기서는 키바나를 이용해서 생성하겠습니다. kibana 경로 `http://${host}:5601`.  
 메뉴 하단으로 내려가면 Dev Tools가 있는데 엘라스틱 서치 쿼리를 직접 입력할 수 있는 콘솔창이 나타납니다.   
 <img width="180" height="500" alt="스크린샷 2021-08-18 오후 8 42 21" src="https://user-images.githubusercontent.com/38929712/129895113-2bbc417b-5d75-4afc-90de-4513df216e4b.png">
